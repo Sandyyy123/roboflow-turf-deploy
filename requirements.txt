@@ -1,0 +1,11 @@
+# Core API (deployment)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+pydantic>=2.0
+
+# Imaging / data prep
+Pillow>=10.0
+
+# Roboflow inference (real mode; optional for demo)
+inference-sdk>=0.9 ; python_version >= "3.8"
